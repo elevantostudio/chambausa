@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida a Scarborn</title>
+    <style>
+        body {
+            background-color: #0a0a0a !important;
+            color: #f5f5f5 !important;
+            font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            border: 1px solid #8b0000;
+            padding: 30px;
+            background-color: #000000 !important;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 1px solid #8b0000;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .logo-img {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+        .protocol-name {
+            font-family: 'Playfair Display', 'Crimson Text', serif;
+            font-size: 24px;
+            color: #8b0000;
+            letter-spacing: 2px;
+            margin: 10px 0;
+        }
+        .subject {
+            font-size: 14px;
+            color: #b8860b;
+            margin-top: 5px;
+        }
+        .content {
+            line-height: 1.6;
+            font-size: 14px;
+            margin: 30px 0;
+            color: #f5f5f5 !important;
+        }
+        .content p,
+        .content ul,
+        .content li,
+        .content strong {
+            color: #f5f5f5 !important;
+        }
+        * {
+            color: inherit;
+        }
+        .button {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            padding: 12px 24px;
+            background-color: #8b0000;
+            color: #f5f5f5;
+            text-decoration: none;
+            text-align: center;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #999999 !important;
+            margin-top: 30px;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+        }
+        .footer p {
+            color: #999999 !important;
+        }
+        .warning {
+            color: #b8860b;
+            font-style: italic;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+        .highlight {
+            color: #8b0000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+    <body style="background-color: #0a0a0a !important; color: #f5f5f5 !important;">
+    <div class="container" style="background-color: #000000 !important;">
+        <div class="header">
+            <img src="https://gbhkpkkywzkacemuuqcq.supabase.co/storage/v1/object/public/logo/scarborn-logo.png" alt="Scarborn" class="logo-img">
+            <div class="protocol-name">SCARBORN PROTOCOL</div>
+            <div class="subject">Tu sumisión ha comenzado...</div>
+        </div>
+        
+        <div class="content">
+            <p style="color: #f5f5f5 !important;"><strong style="color: #f5f5f5 !important;">{{ .Email }},</strong></p>
+            
+            <p style="color: #f5f5f5 !important;">Has tomado la decisión correcta. Scarborn no es para las débiles. Aquí descubrirás quién realmente eres cuando te rindes completamente.</p>
+            
+            <p style="color: #f5f5f5 !important;"><strong style="color: #f5f5f5 !important;">Confirma tu entrega total:</strong></p>
+            
+            <a href="{{ .ConfirmationURL }}" class="button" style="color: #f5f5f5 !important; background-color: #8b0000 !important;">🔗 ACEPTO MI DESTINO</a>
+            
+            <p style="color: #f5f5f5 !important;"><strong style="color: #f5f5f5 !important;">Lo que te espera no es un juego:</strong></p>
+            <ul style="color: #f5f5f5 !important;">
+                <li style="color: #f5f5f5 !important;">🎯 Diagnóstico que revelará tu verdadera naturaleza</li>
+                <li style="color: #f5f5f5 !important;">🔮 Rituales que quebrarán tus límites mentales</li>
+                <li style="color: #f5f5f5 !important;">📈 Seguimiento de tu progreso hacia la sumisión total</li>
+                <li style="color: #f5f5f5 !important;">🎮 Misiones que pondrán a prueba tu obediencia</li>
+            </ul>
+            
+            <p style="color: #f5a5a5 !important; font-weight: bold; font-style: italic; margin: 25px 0; padding: 15px; border-left: 3px solid #8b0000; background-color: #1a0000;">
+                "Solo las que se entregan completamente descubren su verdadero poder."
+            </p>
+            
+            <div style="text-align: center; margin: 30px 0; border-top: 1px solid #333; padding-top: 20px;">
+                <p style="color: #b8860b !important; font-size: 12px; margin-bottom: 10px;">Únete a la comunidad:</p>
+                <a href="https://www.tiktok.com/@scarborn2025" style="color: #ff4444 !important; text-decoration: none; font-weight: bold;">📱 TikTok @scarborn2025</a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="protocol-name" style="font-size: 16px; color: #8b0000 !important;">SCARBORN</div>
+            <p class="warning" style="color: #b8860b !important;">Al cruzar este umbral, juras ser mayor de 18 años y comprender que Scarborn es un protocolo de ficción para adultos. La realidad que alteres a partir de aquí, será tu responsabilidad.</p>
+            <p class="warning" style="color: #b8860b !important;">Este canal de comunicación es unidireccional. No responda a este mensaje.</p>
+        </div>
+    </div>
+</body>
+</html>
